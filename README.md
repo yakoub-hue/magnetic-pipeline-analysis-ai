@@ -37,12 +37,15 @@ Advanced classification:
 
 Detect presence of multiple parallel pipelines
 More complex spatial reasoning
- Data Description
+
+ Data Description:
+ 
 Multi-channel magnetic images (4 channels: Bx, By, Bz, Norm)
 Variable resolution: from 150×150 to 4000×3750
 1 pixel = 0.2 meters
 Data includes synthetic + real measurements
- Methodology
+ 
+ Methodology:
 
 The project combines:
 
@@ -50,7 +53,8 @@ Deep Learning models (CNN, EfficientNet)
 Classical ML (XGBoost)
 Signal processing techniques
 Physics-inspired geometric modeling
- Key Contribution
+ 
+ Key Contribution:
 
 A geometric pipeline was developed for Task 2 (width estimation):
 
@@ -67,11 +71,13 @@ MAE (straight pipelines): 0.334 m
 R²: 0.981
 Best performance among all tested methods
 
-Limitations:
+ Limitations:
 
 Lower performance on curved pipelines
 Partial data coverage
- Tech Stack
+
+ Tech Stack:
+ 
 Python
 PyTorch
 NumPy / OpenCV
