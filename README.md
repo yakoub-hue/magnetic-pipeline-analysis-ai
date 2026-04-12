@@ -67,8 +67,7 @@ This approach significantly outperforms learning-based baselines.
 
  Results:
  
-MAE (straight pipelines): 0.334 m
-R²: 0.981
+MAE (straight pipelines): 1.18 m
 Best performance among all tested methods
 
  Limitations:
