@@ -2,12 +2,10 @@
 Project Overview
 
 This project was developed in collaboration with an industrial partner, focusing on the automation of underground pipeline detection using magnetic field data.
-
 The objective is to design machine learning and physics-based approaches capable of extracting key information from multi-channel magnetic maps.
-
 According to the project specification , the goal is to assist non-expert operators in analyzing complex magnetic signals and making reliable decisions in real-world conditions.
 
- Tasks
+ Tasks :
 
 The project is structured into four main tasks:
 
@@ -17,6 +15,7 @@ Binary classification:
 
 Detect whether a pipeline is present or not
 Output: 0 (no pipe) / 1 (pipe)
+
  Task 2 — Magnetic Width Estimation
 
 Regression problem:
@@ -24,12 +23,14 @@ Regression problem:
 Estimate the effective width of the magnetic field influence
 Target range: 5m – 80m
 Goal: MAE < 1m
+
  Task 3 — Current Intensity Classification
 
 Binary classification:
 
 Determine if the injected current is sufficient
 Focus on minimizing false negatives
+
  Task 4 — Parallel Pipeline Detection
 
 Advanced classification:
@@ -60,7 +61,8 @@ Robust width estimation via median
 
 This approach significantly outperforms learning-based baselines.
 
- Results
+ Results:
+ 
 MAE (straight pipelines): 0.334 m
 R²: 0.981
 Best performance among all tested methods
